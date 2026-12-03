@@ -203,6 +203,11 @@
       "sha256": "d74e1fbcdd18d30fa41e973b30f6a97efdd74797a48699214f3490609c81a127"
     },
     {
+      "path": "assets/game/functions/box_1.png",
+      "size": 307070,
+      "sha256": "bd389102f56a752e641132b486b21ecf804e4f80457e7cfe60ffb67880fdc2ef"
+    },
+    {
       "path": "assets/game/functions/button_1.png",
       "size": 166144,
       "sha256": "6b500a25f8a55393981fa861690c7732b2380653f46b9d2a16f20115bfd5cc8e"
