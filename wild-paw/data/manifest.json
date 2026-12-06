@@ -448,6 +448,11 @@
       "sha256": "4b1aac07255bd79c5a249e0fb2b001022fe02c15ee6ca7298c53cd331d46db78"
     },
     {
+      "path": "assets/game/icons/crosshair_1.png",
+      "size": 49284,
+      "sha256": "c361ffbb7bc697c3ed2959521171414bea2da0928d3bd528141602f67c7836d4"
+    },
+    {
       "path": "assets/game/icons/dash_1.png",
       "size": 101388,
       "sha256": "ef0a4a07f114ba876aaa3d83d42dcce72fffae05930d8c6c06d42df24dad1b37"
