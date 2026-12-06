@@ -493,6 +493,11 @@
       "sha256": "03c33e8390439a73cc5445a2d9c3a182f640538f968f900b16ac1c176cc15d28"
     },
     {
+      "path": "assets/game/icons/essence_1.png",
+      "size": 64865,
+      "sha256": "a777bca12a01cf4c9c509ab41b43f5000cebe01951bccbea38c541f0246727b6"
+    },
+    {
       "path": "assets/game/icons/friends_1.png",
       "size": 88085,
       "sha256": "8495a4c016d13a56fe7405ef91b63e2f752eed7b18f6b76609c34a7043e64de8"
@@ -1148,6 +1153,11 @@
       "sha256": "792802af81f6421ec60098b7b5b650a8083e8828a0e1459a710d73c3b452760c"
     },
     {
+      "path": "assets/game/sprite/sprite_cat_1.png",
+      "size": 41198,
+      "sha256": "e98736122f5524b2fbefd1b84e39f72dfeefcf41f7f807297745a2f8de659031"
+    },
+    {
       "path": "assets/game/sprite/sprite_enemy_1-1.png",
       "size": 92706,
       "sha256": "8ced57d126ff517fcc4cbda98018e5e091faf78bdf3d88622459b481bc492949"
@@ -1196,6 +1206,11 @@
       "path": "assets/game/sprite/sprite_enemy_3-3.png",
       "size": 90533,
       "sha256": "6e9aea577c5238e5b65dc5733e9bbe10aa42f8d21c59e83911389770b23d59f0"
+    },
+    {
+      "path": "assets/game/sprite/sprite_fox_1.png",
+      "size": 43096,
+      "sha256": "e11b29938c1748015dadcc9a28554b92b23dd1b42f1d2a854d145ffaa508f4fa"
     },
     {
       "path": "assets/game/weapon/fireball_1.png",
