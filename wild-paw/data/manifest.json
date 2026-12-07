@@ -1199,8 +1199,8 @@
     },
     {
       "path": "assets/game/sprite/sprite_cat_1.png",
-      "size": 41198,
-      "sha256": "e98736122f5524b2fbefd1b84e39f72dfeefcf41f7f807297745a2f8de659031"
+      "size": 32090,
+      "sha256": "5ca699a15113eafb3bf86ee66a5a484b6e686a18e748adc2cc66461d284c75e4"
     },
     {
       "path": "assets/game/sprite/sprite_enemy_1-1.png",
