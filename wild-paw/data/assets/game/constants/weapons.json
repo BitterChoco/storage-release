@@ -104,7 +104,7 @@
       "image-impact": "weapon_8-4.png",
       "base-damage": 19,
       "bonuses": {
-        "slow": 3,
+        "slow": 30,
         "duration": 2
       }
     },

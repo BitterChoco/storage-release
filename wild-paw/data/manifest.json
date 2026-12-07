@@ -153,24 +153,24 @@
       "sha256": "c4ebfac9bc99326d72fb71f1406ef42957e00d103be2a0e601aefd0247233b08"
     },
     {
+      "path": "assets/game/constants/tower.json",
+      "size": 1751,
+      "sha256": "7cf10a08d3f2d8025ec69341f484aaaabc35ab75b7f5d5e413253637e4a3be17"
+    },
+    {
       "path": "assets/game/constants/watch-ads-rewards.json",
       "size": 489,
       "sha256": "89e9945a350026d85ee47e525cad6cf964ec96fbe91f70c11daad15b96e6909f"
     },
     {
       "path": "assets/game/constants/weapons.json",
-      "size": 3665,
-      "sha256": "362dab6f9fbece870786caa9ac9158f8c2e9623632abac62493d75ba6ee2a7f0"
+      "size": 3666,
+      "sha256": "5549da0af5bb4335508328628768889a19ddf1e9fcb1cfbd8d282ee6cf3b7b59"
     },
     {
       "path": "assets/game/constants/weekly-login-rewards.json",
       "size": 563,
       "sha256": "95a593e3b61924f38d4222368ca501d9d00d7ed20fff5c66188e1a860deb8e52"
-    },
-    {
-      "path": "assets/game/effects/block_1.png",
-      "size": 21000,
-      "sha256": "88e0a17f90f2a327b468357392719630d18ee7936b0c12d155b9eefe53c596d0"
     },
     {
       "path": "assets/game/effects/burn_1.png",
@@ -188,14 +188,19 @@
       "sha256": "66520e465256d0214e2f19120a893bb610861afaec3c461566db732fb4322c4f"
     },
     {
+      "path": "assets/game/effects/lightning_1.png",
+      "size": 15967,
+      "sha256": "cfc8929ec445d65fb73f24bc8d57f37187c046acbb0a1ac9a6d60ae30db58254"
+    },
+    {
       "path": "assets/game/effects/poison_1.png",
       "size": 23942,
       "sha256": "f0d2a684849c062938ed63a7de6dd9ba43fe4aa098e0fc848d780394075ae2d9"
     },
     {
-      "path": "assets/game/effects/shock_1.png",
-      "size": 15967,
-      "sha256": "cfc8929ec445d65fb73f24bc8d57f37187c046acbb0a1ac9a6d60ae30db58254"
+      "path": "assets/game/effects/shield_1.png",
+      "size": 21000,
+      "sha256": "88e0a17f90f2a327b468357392719630d18ee7936b0c12d155b9eefe53c596d0"
     },
     {
       "path": "assets/game/enemy/enemy_1-1.png",
@@ -1251,6 +1256,36 @@
       "path": "assets/game/sprite/sprite_fox_1.png",
       "size": 43096,
       "sha256": "e11b29938c1748015dadcc9a28554b92b23dd1b42f1d2a854d145ffaa508f4fa"
+    },
+    {
+      "path": "assets/game/tower/tower_1.png",
+      "size": 32075,
+      "sha256": "349a8b4721aa01f6a4e6cfe42186d325447ddc2d51ea29352fdb0b6fd854f9dd"
+    },
+    {
+      "path": "assets/game/tower/tower_2.png",
+      "size": 26615,
+      "sha256": "18df26313ebd75737d43a6cb3db6646c1f9f0f9ad7ce939d90d7e56349947ce9"
+    },
+    {
+      "path": "assets/game/tower/tower_3.png",
+      "size": 29854,
+      "sha256": "7dcd03eb9206c9c26864c60810fa005b6684de700b3ff45db57007562178448a"
+    },
+    {
+      "path": "assets/game/tower/tower_4.png",
+      "size": 25570,
+      "sha256": "eb89236216c5b6aca0823c6791d8e6fdc1c887ff01a19965760f108c4cb8cbdd"
+    },
+    {
+      "path": "assets/game/tower/tower_5.png",
+      "size": 28801,
+      "sha256": "558e46c9c91b4aabbee9ea402885e51992be23d7e38bf141d7b490a4a7002b9c"
+    },
+    {
+      "path": "assets/game/tower/tower_6.png",
+      "size": 24433,
+      "sha256": "8567f84fd1b8e406d825296d9e937c1f9713af2916e4a0cbdf2d05ffbd437fd7"
     },
     {
       "path": "assets/game/weapon/fireball_1.png",

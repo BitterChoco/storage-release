@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "id": "frost-spire",
+      "name": "Frost Spire",
+      "rarity": "epic",
+      "image-tower": "tower_1.png",
+      "image-effect": "freeze_1.png",
+      "health": 500,
+      "cooldown": 30,
+      "bonuses": {
+        "freeze": 0,
+        "duration": 3
+      }
+    },
+    {
+      "id": "thunder-coil",
+      "name": "Thunder Coil",
+      "rarity": "epic",
+      "image-tower": "tower_2.png",
+      "image-effect": "lightning_1.png",
+      "health": 500,
+      "cooldown": 30,
+      "bonuses": {
+        "slow": 30,
+        "duration": 2
+      }
+    },
+    {
+      "id": "vitality-beacon",
+      "name": "Vitality Beacon",
+      "rarity": "epic",
+      "image-tower": "tower_3.png",
+      "image-effect": "heal_1.png",
+      "health": 500,
+      "cooldown": 30,
+      "bonuses": {}
+    },
+    {
+      "id": "toxic-reactor",
+      "name": "Toxic Reactor",
+      "rarity": "epic",
+      "image-tower": "tower_4.png",
+      "image-effect": "poison_1.png",
+      "health": 500,
+      "cooldown": 30,
+      "bonuses": {
+        "poison": 3,
+        "duration": 3
+      }
+    },
+    {
+      "id": "aegis-guardian",
+      "name": "Aegis Guardian",
+      "rarity": "epic",
+      "image-tower": "tower_5.png",
+      "image-effect": "shield_1.png",
+      "health": 500,
+      "cooldown": 30,
+      "bonuses": {
+        "shield": 500,
+        "duration": 0
+      }
+    },
+    {
+      "id": "inferno-pillar",
+      "name": "Inferno Pillar",
+      "rarity": "epic",
+      "image-tower": "tower_6.png",
+      "image-effect": "burn_1.png",
+      "health": 500,
+      "cooldown": 30,
+      "bonuses": {
+        "burn": 4,
+        "duration": 3
+      }
+    }
+  ]
+}
