@@ -65,6 +65,7 @@
       "health": 500,
       "cooldown": 30,
       "range": 50,
+      "recharge": 15,
       "bonuses": {
         "shield": 500,
         "duration": 0
