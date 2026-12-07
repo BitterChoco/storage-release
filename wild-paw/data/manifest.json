@@ -154,8 +154,8 @@
     },
     {
       "path": "assets/game/constants/tower.json",
-      "size": 1922,
-      "sha256": "188b9b5678c8397a23b09b957646d0555ea47e09a6c9bbbcdf641ec157c1affe"
+      "size": 1928,
+      "sha256": "b713dc1aa362473905ccfc892359212af323ca9675ffcbb897f679a4d5b79177"
     },
     {
       "path": "assets/game/constants/watch-ads-rewards.json",
