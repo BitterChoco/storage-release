@@ -106,5 +106,17 @@
       "moonfox": { "currency": "coin", "price": 2000, "discountPercent": 0 },
       "shadowtail": { "currency": "diamond", "price": 2000, "discountPercent": 0 }
     }
+  },
+  "weapons": {
+    "frostbite-xr": { "currency": "coin", "price": 10000, "discountPercent": 0 },
+    "inferno-striker": { "currency": "coin", "price": 18000, "discountPercent": 10 },
+    "solar-fang": { "currency": "coin", "price": 15000, "discountPercent": 10 },
+    "venom-pulse": { "currency": "coin", "price": 20000, "discountPercent": 15 },
+    "void-reaper": { "currency": "coin", "price": 25000, "discountPercent": 20 },
+    "glacier-breaker": { "currency": "coin", "price": 30000, "discountPercent": 0 },
+    "nebula-cannon": { "currency": "coin", "price": 40000, "discountPercent": 20 },
+    "photon-edge": { "currency": "coin", "price": 18000, "discountPercent": 10 },
+    "titan-crusher": { "currency": "coin", "price": 45000, "discountPercent": 25 },
+    "crimson-viper": { "currency": "coin", "price": 22000, "discountPercent": 15 }
   }
 }

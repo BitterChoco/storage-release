@@ -1,0 +1,140 @@
+
+{
+  "items": [
+    {
+      "id": "frostbite-xr",
+      "name": "Frostbite XR",
+      "rarity": "rare",
+      "image-weapon": "weapon_1-1.png",
+      "image-projectile-1": "weapon_1-2.png",
+      "image-projectile-2": "weapon_1-3.png",
+      "image-impact": "weapon_1-4.png",
+      "base-damage": 15,
+      "bonuses": {
+        "slow": 0,
+        "duration": 2
+      }
+    },
+    {
+      "id": "inferno-striker",
+      "name": "Inferno Striker",
+      "rarity": "epic",
+      "image-weapon": "weapon_2-1.png",
+      "image-projectile-1": "weapon_2-2.png",
+      "image-projectile-2": "weapon_2-3.png",
+      "image-impact": "weapon_2-4.png",
+      "base-damage": 20,
+      "bonuses": {
+        "burn": 4,
+        "duration": 3
+      }
+    },
+    {
+      "id": "solar-fang",
+      "name": "Solar Fang",
+      "rarity": "rare",
+      "image-weapon": "weapon_3-1.png",
+      "image-projectile-1": "weapon_3-2.png",
+      "image-projectile-2": "weapon_3-3.png",
+      "image-impact": "weapon_3-4.png",
+      "base-damage": 17,
+      "bonuses": {
+        "critical": 10
+      }
+    },
+    {
+      "id": "venom-pulse",
+      "name": "Venom Pulse",
+      "rarity": "epic",
+      "image-weapon": "weapon_4-1.png",
+      "image-projectile-1": "weapon_4-2.png",
+      "image-projectile-2": "weapon_4-3.png",
+      "image-impact": "weapon_4-4.png",
+      "base-damage": 18,
+      "bonuses": {
+        "poison": 3,
+        "duration": 4
+      }
+    },
+    {
+      "id": "void-reaper",
+      "name": "Void Reaper",
+      "rarity": "legendary",
+      "image-weapon": "weapon_5-1.png",
+      "image-projectile-1": "weapon_5-2.png",
+      "image-projectile-2": "weapon_5-3.png",
+      "image-impact": "weapon_5-4.png",
+      "base-damage": 25,
+      "bonuses": {
+        "lifesteal": 3
+      }
+    },
+    {
+      "id": "glacier-breaker",
+      "name": "Glacier Breaker",
+      "rarity": "epic",
+      "image-weapon": "weapon_6-1.png",
+      "image-projectile-1": "weapon_6-2.png",
+      "image-projectile-2": "weapon_6-3.png",
+      "image-impact": "weapon_6-4.png",
+      "base-damage": 21,
+      "bonuses": {
+        "freeze": 0,
+        "duration": 2
+      }
+    },
+    {
+      "id": "nebula-cannon",
+      "name": "Nebula Cannon",
+      "rarity": "legendary",
+      "image-weapon": "weapon_7-1.png",
+      "image-projectile-1": "weapon_7-2.png",
+      "image-projectile-2": "weapon_7-3.png",
+      "image-impact": "weapon_7-4.png",
+      "base-damage": 28,
+      "bonuses": {
+        "explosion": 12,
+        "radius": 2
+      }
+    },
+    {
+      "id": "photon-edge",
+      "name": "Photon Edge",
+      "rarity": "rare",
+      "image-weapon": "weapon_8-1.png",
+      "image-projectile-1": "weapon_8-2.png",
+      "image-projectile-2": "weapon_8-3.png",
+      "image-impact": "weapon_8-4.png",
+      "base-damage": 19,
+      "bonuses": {
+        "pierce": 0
+      }
+    },
+    {
+      "id": "titan-crusher",
+      "name": "Titan Crusher",
+      "rarity": "legendary",
+      "image-weapon": "weapon_9-1.png",
+      "image-projectile-1": "weapon_9-2.png",
+      "image-projectile-2": "weapon_9-3.png",
+      "image-impact": "weapon_9-4.png",
+      "base-damage": 30,
+      "bonuses": {
+        "knockback": 5
+      }
+    },
+    {
+      "id": "crimson-viper",
+      "name": "Crimson Viper",
+      "rarity": "rare",
+      "image-weapon": "weapon_10-1.png",
+      "image-projectile-1": "weapon_10-2.png",
+      "image-projectile-2": "weapon_10-3.png",
+      "image-impact": "weapon_10-4.png",
+      "base-damage": 20,
+      "bonuses": {
+        "critical": 15
+      }
+    }
+  ]
+}
