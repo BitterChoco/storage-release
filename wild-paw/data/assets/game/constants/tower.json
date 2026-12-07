@@ -38,7 +38,7 @@
       "cooldown": 60,
       "range": 50,
       "bonuses": {
-        "heal": 2,
+        "heal": 5,
         "duration": 0
       }
     },
@@ -52,7 +52,7 @@
       "cooldown": 60,
       "range": 50,
       "bonuses": {
-        "poison": 2,
+        "poison": 5,
         "duration": 1
       }
     },
@@ -81,7 +81,7 @@
       "cooldown": 60,
       "range": 50,
       "bonuses": {
-        "burn": 2,
+        "burn": 5,
         "duration": 1
       }
     }
