@@ -6,7 +6,7 @@
       "rarity": "epic",
       "image-tower": "tower_1.png",
       "image-effect": "freeze_1.png",
-      "health": 500,
+      "health": 250,
       "cooldown": 60,
       "range": 50,
       "bonuses": {
@@ -20,7 +20,7 @@
       "rarity": "epic",
       "image-tower": "tower_2.png",
       "image-effect": "lightning_1.png",
-      "health": 500,
+      "health": 250,
       "cooldown": 60,
       "range": 50,
       "bonuses": {
@@ -34,7 +34,7 @@
       "rarity": "epic",
       "image-tower": "tower_3.png",
       "image-effect": "heal_1.png",
-      "health": 500,
+      "health": 250,
       "cooldown": 60,
       "range": 50,
       "bonuses": {
@@ -48,7 +48,7 @@
       "rarity": "epic",
       "image-tower": "tower_4.png",
       "image-effect": "poison_1.png",
-      "health": 500,
+      "health": 250,
       "cooldown": 60,
       "range": 50,
       "bonuses": {
@@ -62,7 +62,7 @@
       "rarity": "epic",
       "image-tower": "tower_5.png",
       "image-effect": "shield_1.png",
-      "health": 500,
+      "health": 250,
       "cooldown": 60,
       "range": 50,
       "recharge": 30,
@@ -77,7 +77,7 @@
       "rarity": "epic",
       "image-tower": "tower_6.png",
       "image-effect": "burn_1.png",
-      "health": 500,
+      "health": 250,
       "cooldown": 60,
       "range": 50,
       "bonuses": {
