@@ -7,7 +7,7 @@
       "image-tower": "tower_1.png",
       "image-effect": "freeze_1.png",
       "health": 500,
-      "cooldown": 30,
+      "cooldown": 60,
       "range": 50,
       "bonuses": {
         "freeze": 0,
@@ -21,7 +21,7 @@
       "image-tower": "tower_2.png",
       "image-effect": "lightning_1.png",
       "health": 500,
-      "cooldown": 30,
+      "cooldown": 60,
       "range": 50,
       "bonuses": {
         "slow": 30,
@@ -35,7 +35,7 @@
       "image-tower": "tower_3.png",
       "image-effect": "heal_1.png",
       "health": 500,
-      "cooldown": 30,
+      "cooldown": 60,
       "range": 50,
       "bonuses": {
         "heal": 2,
@@ -49,7 +49,7 @@
       "image-tower": "tower_4.png",
       "image-effect": "poison_1.png",
       "health": 500,
-      "cooldown": 30,
+      "cooldown": 60,
       "range": 50,
       "bonuses": {
         "poison": 2,
@@ -63,9 +63,9 @@
       "image-tower": "tower_5.png",
       "image-effect": "shield_1.png",
       "health": 500,
-      "cooldown": 30,
+      "cooldown": 60,
       "range": 50,
-      "recharge": 10,
+      "recharge": 30,
       "bonuses": {
         "shield": 350,
         "duration": 0
@@ -78,7 +78,7 @@
       "image-tower": "tower_6.png",
       "image-effect": "burn_1.png",
       "health": 500,
-      "cooldown": 30,
+      "cooldown": 60,
       "range": 50,
       "bonuses": {
         "burn": 2,
