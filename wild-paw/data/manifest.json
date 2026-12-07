@@ -149,8 +149,8 @@
     },
     {
       "path": "assets/game/constants/store-pricing.json",
-      "size": 7499,
-      "sha256": "f0c91afbdb8265b731c228285134159057d21d155f76d5f0769cc718f7218d7e"
+      "size": 7407,
+      "sha256": "c4ebfac9bc99326d72fb71f1406ef42957e00d103be2a0e601aefd0247233b08"
     },
     {
       "path": "assets/game/constants/watch-ads-rewards.json",
@@ -159,8 +159,8 @@
     },
     {
       "path": "assets/game/constants/weapons.json",
-      "size": 3703,
-      "sha256": "aefe3f194bfad1faf40b7ceef4ec617055c6832d86ddcaafa6bc50622bb0b570"
+      "size": 3665,
+      "sha256": "362dab6f9fbece870786caa9ac9158f8c2e9623632abac62493d75ba6ee2a7f0"
     },
     {
       "path": "assets/game/constants/weekly-login-rewards.json",
