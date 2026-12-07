@@ -11,7 +11,7 @@
       "range": 50,
       "bonuses": {
         "freeze": 0,
-        "duration": 3
+        "duration": 1
       }
     },
     {
@@ -25,7 +25,7 @@
       "range": 50,
       "bonuses": {
         "slow": 30,
-        "duration": 2
+        "duration": 1
       }
     },
     {
@@ -38,7 +38,7 @@
       "cooldown": 30,
       "range": 50,
       "bonuses": {
-        "heal": 5,
+        "heal": 2,
         "duration": 0
       }
     },
@@ -52,8 +52,8 @@
       "cooldown": 30,
       "range": 50,
       "bonuses": {
-        "poison": 3,
-        "duration": 3
+        "poison": 2,
+        "duration": 1
       }
     },
     {
@@ -80,8 +80,8 @@
       "cooldown": 30,
       "range": 50,
       "bonuses": {
-        "burn": 4,
-        "duration": 3
+        "burn": 2,
+        "duration": 1
       }
     }
   ]
