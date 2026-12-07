@@ -168,6 +168,36 @@
       "sha256": "95a593e3b61924f38d4222368ca501d9d00d7ed20fff5c66188e1a860deb8e52"
     },
     {
+      "path": "assets/game/effects/block_1.png",
+      "size": 21000,
+      "sha256": "88e0a17f90f2a327b468357392719630d18ee7936b0c12d155b9eefe53c596d0"
+    },
+    {
+      "path": "assets/game/effects/burn_1.png",
+      "size": 17880,
+      "sha256": "c0fc66ff94f429f202df11285405573a15d800b001c9fedd45e4f2f0b86520ca"
+    },
+    {
+      "path": "assets/game/effects/freeze_1.png",
+      "size": 21846,
+      "sha256": "5b3eaa7ac8b48c21e47e45b9eeedc5343f3337b346a63fde361fb4c627a5ad21"
+    },
+    {
+      "path": "assets/game/effects/heal_1.png",
+      "size": 21401,
+      "sha256": "66520e465256d0214e2f19120a893bb610861afaec3c461566db732fb4322c4f"
+    },
+    {
+      "path": "assets/game/effects/poison_1.png",
+      "size": 23942,
+      "sha256": "f0d2a684849c062938ed63a7de6dd9ba43fe4aa098e0fc848d780394075ae2d9"
+    },
+    {
+      "path": "assets/game/effects/shock_1.png",
+      "size": 15967,
+      "sha256": "cfc8929ec445d65fb73f24bc8d57f37187c046acbb0a1ac9a6d60ae30db58254"
+    },
+    {
       "path": "assets/game/enemy/enemy_1-1.png",
       "size": 7497,
       "sha256": "0699012e9a197b4b38f3f3ce64e0ccfda16a41191363cc6190fd4500c7f3faf7"
