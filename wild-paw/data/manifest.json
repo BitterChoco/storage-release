@@ -1299,23 +1299,23 @@
     },
     {
       "path": "assets/game/weapon/weapon_10-1.png",
-      "size": 91408,
-      "sha256": "50607163fc5f3c912e2c9e82d79b4c8de4c1e7cd00ae51a0fd8a19b14c05b441"
+      "size": 93416,
+      "sha256": "a62444220aa54a45e9fed0a8ddec9c7820fbbd5d71f5f84f7e39cdfce1d9c22e"
     },
     {
       "path": "assets/game/weapon/weapon_10-2.png",
-      "size": 24512,
-      "sha256": "03c65ae676a10a88c4d29dd53db1b5c189197eada1ff165c7200cca2628f0f18"
+      "size": 29620,
+      "sha256": "083ba1675634b1f6eb16bb4b122af5645b2bd33086cbb662e45579079b722e56"
     },
     {
       "path": "assets/game/weapon/weapon_10-3.png",
-      "size": 47464,
-      "sha256": "1c391dfb6444c0f00613b72fa760eeb9fa94c40fb531b5b8dfbb874e55f2fd87"
+      "size": 110858,
+      "sha256": "4022e6c0e186a5b643deed9d709a16387cd8e9dad93ad71df72dee36088ff8b8"
     },
     {
       "path": "assets/game/weapon/weapon_10-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 55111,
+      "sha256": "ee2594a7dab2fbbb42be9fa8377573adb39b61e60098624a6ae5ca075e2fa824"
     },
     {
       "path": "assets/game/weapon/weapon_1-1.png",
@@ -1334,8 +1334,8 @@
     },
     {
       "path": "assets/game/weapon/weapon_1-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 42188,
+      "sha256": "5a681c5e71ad569774abeecf331e7c0e91da2473ea77948ed5297239660a4e43"
     },
     {
       "path": "assets/game/weapon/weapon_2-1.png",
@@ -1354,8 +1354,8 @@
     },
     {
       "path": "assets/game/weapon/weapon_2-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 41954,
+      "sha256": "a0930b3054c111676fc40c04c6f55ce4de778ee3ac712be20e124953c0fb1e16"
     },
     {
       "path": "assets/game/weapon/weapon_3-1.png",
@@ -1374,8 +1374,8 @@
     },
     {
       "path": "assets/game/weapon/weapon_3-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 35339,
+      "sha256": "96dfceaa5a4a3235150ebff2750fc6b2ff4f8467f371cd8a277c28cfedbb07ef"
     },
     {
       "path": "assets/game/weapon/weapon_4-1.png",
@@ -1394,8 +1394,8 @@
     },
     {
       "path": "assets/game/weapon/weapon_4-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 46533,
+      "sha256": "b04c018a6a3539d5e5a52664ea27307318087ee747ca74f1f9e74eeef0a3187f"
     },
     {
       "path": "assets/game/weapon/weapon_5-1.png",
@@ -1414,88 +1414,88 @@
     },
     {
       "path": "assets/game/weapon/weapon_5-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 62544,
+      "sha256": "809330b47e1104ffd30651369edca67c70661acde218b2d2c6522fc53e6c825e"
     },
     {
       "path": "assets/game/weapon/weapon_6-1.png",
-      "size": 91408,
-      "sha256": "50607163fc5f3c912e2c9e82d79b4c8de4c1e7cd00ae51a0fd8a19b14c05b441"
+      "size": 138121,
+      "sha256": "9e5f8bd1fac6543c61b7e6e461b4d006d92303356629b361979c662759fa3db0"
     },
     {
       "path": "assets/game/weapon/weapon_6-2.png",
-      "size": 24512,
-      "sha256": "03c65ae676a10a88c4d29dd53db1b5c189197eada1ff165c7200cca2628f0f18"
+      "size": 23064,
+      "sha256": "5be17c67047bb0accf230f624c4ebac47eb64da29ec7779a01d90a3b33af8fc7"
     },
     {
       "path": "assets/game/weapon/weapon_6-3.png",
-      "size": 47464,
-      "sha256": "1c391dfb6444c0f00613b72fa760eeb9fa94c40fb531b5b8dfbb874e55f2fd87"
+      "size": 44820,
+      "sha256": "495437df22bcd99c17e45c3350d8c13438de522aef5912ed5bba75a4e2a6c151"
     },
     {
       "path": "assets/game/weapon/weapon_6-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 45622,
+      "sha256": "393b968c68b6a403c03b92cb3dbd098468b9754354393353cba44a7680aaa19e"
     },
     {
       "path": "assets/game/weapon/weapon_7-1.png",
-      "size": 91408,
-      "sha256": "50607163fc5f3c912e2c9e82d79b4c8de4c1e7cd00ae51a0fd8a19b14c05b441"
+      "size": 96734,
+      "sha256": "6553571ea4b6b39aca2ab1b97a809cdf444139308239c44beba7ec650422a677"
     },
     {
       "path": "assets/game/weapon/weapon_7-2.png",
-      "size": 24512,
-      "sha256": "03c65ae676a10a88c4d29dd53db1b5c189197eada1ff165c7200cca2628f0f18"
+      "size": 25240,
+      "sha256": "dc9fdb099d70705ae8d7d2dbeb1eef6d5362cc008d25ca5dde407956a22a0191"
     },
     {
       "path": "assets/game/weapon/weapon_7-3.png",
-      "size": 47464,
-      "sha256": "1c391dfb6444c0f00613b72fa760eeb9fa94c40fb531b5b8dfbb874e55f2fd87"
+      "size": 49504,
+      "sha256": "d2c87161c85b3b286b0911e89bdf6d9b7e9d51bfecb0d363876bb735ea52c414"
     },
     {
       "path": "assets/game/weapon/weapon_7-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 48910,
+      "sha256": "4c2b98e9faa407898c05edbf1a90dcadd8d191ffb6aaad3eac9003419cc640e6"
     },
     {
       "path": "assets/game/weapon/weapon_8-1.png",
-      "size": 91408,
-      "sha256": "50607163fc5f3c912e2c9e82d79b4c8de4c1e7cd00ae51a0fd8a19b14c05b441"
+      "size": 105581,
+      "sha256": "ca971dec5d9126d309c4564a00f73e7334f8c3ca423a8361bfc126c1cc3d682d"
     },
     {
       "path": "assets/game/weapon/weapon_8-2.png",
-      "size": 24512,
-      "sha256": "03c65ae676a10a88c4d29dd53db1b5c189197eada1ff165c7200cca2628f0f18"
+      "size": 29008,
+      "sha256": "772f65f5542a8ab36b03acf47bc2b5f0a8f65e1db0187c4e1a3115650c4cc1ba"
     },
     {
       "path": "assets/game/weapon/weapon_8-3.png",
-      "size": 47464,
-      "sha256": "1c391dfb6444c0f00613b72fa760eeb9fa94c40fb531b5b8dfbb874e55f2fd87"
+      "size": 56547,
+      "sha256": "2468220936f8fa106232c203622039d68e1f66a19d4bc7b8717a5b2ab348c559"
     },
     {
       "path": "assets/game/weapon/weapon_8-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 65789,
+      "sha256": "0fa0e22c158ce1ea252c0bc78e45d84c8f5fe027e35b7604d18257fd001374c2"
     },
     {
       "path": "assets/game/weapon/weapon_9-1.png",
-      "size": 91408,
-      "sha256": "50607163fc5f3c912e2c9e82d79b4c8de4c1e7cd00ae51a0fd8a19b14c05b441"
+      "size": 92264,
+      "sha256": "be8bcdde7d6e96280b25839613c945358583a4514f9cc9b326d42d9ccb9430d7"
     },
     {
       "path": "assets/game/weapon/weapon_9-2.png",
-      "size": 24512,
-      "sha256": "03c65ae676a10a88c4d29dd53db1b5c189197eada1ff165c7200cca2628f0f18"
+      "size": 23281,
+      "sha256": "e9c7498c674b581512bbc1dc8418b056b4fa9cd46a57a01bd25f739f774a701c"
     },
     {
       "path": "assets/game/weapon/weapon_9-3.png",
-      "size": 47464,
-      "sha256": "1c391dfb6444c0f00613b72fa760eeb9fa94c40fb531b5b8dfbb874e55f2fd87"
+      "size": 45094,
+      "sha256": "88b6cbf5350fd12d4d537721d831dd1625dba0eebbff7eb8f14e9989f57bf3fd"
     },
     {
       "path": "assets/game/weapon/weapon_9-4.png",
-      "size": 250190,
-      "sha256": "9f4984b2263aeed71dcfd40e88d28b9d39f0a7c05b6fed42e0cd5d9c2a4f105e"
+      "size": 55923,
+      "sha256": "46816ebc0e49022c3c900acc0894bb0ef06c7916ef90b09e772db57606bb400a"
     }
   ]
 }
