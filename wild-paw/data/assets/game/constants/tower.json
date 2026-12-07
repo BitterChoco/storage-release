@@ -62,7 +62,7 @@
       "rarity": "epic",
       "image-tower": "tower_5.png",
       "image-effect": "shield_1.png",
-      "health": 250,
+      "health": 100,
       "cooldown": 60,
       "range": 50,
       "recharge": 30,
