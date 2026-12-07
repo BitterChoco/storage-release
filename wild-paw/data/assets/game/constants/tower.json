@@ -37,7 +37,10 @@
       "health": 500,
       "cooldown": 30,
       "range": 10,
-      "bonuses": {}
+      "bonuses": {
+        "heal": 5,
+        "duration": 0
+      }
     },
     {
       "id": "toxic-reactor",
