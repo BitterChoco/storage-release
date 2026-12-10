@@ -443,6 +443,26 @@
       "sha256": "61ce3235a822919cdea6874943222afd2c2a876bc1d3fa13f5f7522e57d0df8f"
     },
     {
+      "path": "assets/game/icons/border_item_card_blue_1.png",
+      "size": 11386,
+      "sha256": "bd574f35569586b01df538b1e67c9468674ad2d89224a3c3558970fc3e3163e6"
+    },
+    {
+      "path": "assets/game/icons/border_item_card_yellow_1.png",
+      "size": 15611,
+      "sha256": "16e2b3a02cf1687030d301a4e6c1928c4b139bc6d3a66aa9df7d214c918a4b61"
+    },
+    {
+      "path": "assets/game/icons/border_panel_1.png",
+      "size": 39056,
+      "sha256": "033904da327429b67d58712a407435b898b13b8e73e382066ffc3b180e07ae17"
+    },
+    {
+      "path": "assets/game/icons/border_value_1.png",
+      "size": 9677,
+      "sha256": "9eb14e367c188b21b55cf3a611a8855a666ee8e58749bd6bb9bfedb6d68c2b5a"
+    },
+    {
       "path": "assets/game/icons/border_wave_1.png",
       "size": 46793,
       "sha256": "cb91b6e37b3aca2ad45f94b4b83d079618e09ec3c7ac602bc00efbeaadcde915"
@@ -458,6 +478,26 @@
       "sha256": "4a20ec6a932e800ff32d077aaccbfaca85ea5b79c30bc30a65ccd3d932c9be53"
     },
     {
+      "path": "assets/game/icons/button_back_1.png",
+      "size": 24458,
+      "sha256": "22f47eea607db01f232f500f4eda6f724a3d2d98be7b4d855b5240394a9fc4a6"
+    },
+    {
+      "path": "assets/game/icons/button_blue_1.png",
+      "size": 21460,
+      "sha256": "f52a80fd77b0f77ab959ea14937f095c3ae25f52e570a20600641c74068bb3b0"
+    },
+    {
+      "path": "assets/game/icons/button_purple_1.png",
+      "size": 8949,
+      "sha256": "7d31e9cee6b735c9d74a41957e560a6ac378d3541067bf8956a0b95a245de319"
+    },
+    {
+      "path": "assets/game/icons/button_yellow_1.png",
+      "size": 41860,
+      "sha256": "589b33a2cd535b7ec380b46255fc56f55da4682e97c1452639acfe12580dc30a"
+    },
+    {
       "path": "assets/game/icons/calendar_1.png",
       "size": 85894,
       "sha256": "6462a00dd92ad98ad0052a5d4b694251e1240ab8b2df5304c002c63420d8e4c8"
@@ -471,6 +511,11 @@
       "path": "assets/game/icons/close_1.png",
       "size": 80861,
       "sha256": "6695276f988ea2652543ebf1ff838de060fa67a416acf2100910257def71a4c2"
+    },
+    {
+      "path": "assets/game/icons/coin_1.png",
+      "size": 15441,
+      "sha256": "0fbbca5105a7ff2657f1596a8eff545114cabf5774d05b403698ae257a237a8a"
     },
     {
       "path": "assets/game/icons/coins_1.png",
@@ -519,8 +564,8 @@
     },
     {
       "path": "assets/game/icons/diamond_1.png",
-      "size": 80493,
-      "sha256": "4d8fa8b04a3fa897eebb3ab1b4e7a53361e5518f406aecc70f59ad6f5fb5226d"
+      "size": 6360,
+      "sha256": "07794e44baefdeb9df9a01216202ddde8d7d6756bb5637d6c63027aa5002e715"
     },
     {
       "path": "assets/game/icons/display_1.png",
@@ -693,9 +738,24 @@
       "sha256": "b7889bf02afa01c00d9a1671a258dcf4d9df4cfe63c9f57f92aa98da245400df"
     },
     {
+      "path": "assets/game/icons/tab_button_1.png",
+      "size": 24583,
+      "sha256": "66fc7d5bbebaa117cd4505f684105aaf9af8578a0614773a27e05b4abd046c94"
+    },
+    {
+      "path": "assets/game/icons/tab_button_selected_1.png",
+      "size": 32399,
+      "sha256": "0a697c3b80eb84c3634ba976a2451994a5d8992c073811f0d61265ea3b8d76c6"
+    },
+    {
       "path": "assets/game/icons/task_1.png",
       "size": 75015,
       "sha256": "b07866f01138be6f2bbe2a4eb52640de55902db94e9c50f3c2b2f42078599dc9"
+    },
+    {
+      "path": "assets/game/icons/title_box_1.png",
+      "size": 30628,
+      "sha256": "121d98e06ed86d782e3d08a0faf80bc652ab3476b221736315d6808754aa7181"
     },
     {
       "path": "assets/game/icons/trash_1.png",
