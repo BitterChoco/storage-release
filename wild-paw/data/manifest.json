@@ -1334,31 +1334,61 @@
     },
     {
       "path": "assets/game/tower/tower_1.png",
+      "size": 68294,
+      "sha256": "e658e237c11d4e154c88ab0264c078b9fdb7ff92b4bbde2cde472fd748890839"
+    },
+    {
+      "path": "assets/game/tower/tower_1_1.png",
       "size": 32075,
       "sha256": "349a8b4721aa01f6a4e6cfe42186d325447ddc2d51ea29352fdb0b6fd854f9dd"
     },
     {
       "path": "assets/game/tower/tower_2.png",
+      "size": 60984,
+      "sha256": "33aecc6ec9b115e2c1127c981ff8a11cb78a7a6127bfad9d20ee10a2630e5918"
+    },
+    {
+      "path": "assets/game/tower/tower_2_1.png",
       "size": 26615,
       "sha256": "18df26313ebd75737d43a6cb3db6646c1f9f0f9ad7ce939d90d7e56349947ce9"
     },
     {
       "path": "assets/game/tower/tower_3.png",
+      "size": 71452,
+      "sha256": "f30c5683b18866285c5bc7587c7df3ee4c68c8bec0482e118c45597a33a19e2c"
+    },
+    {
+      "path": "assets/game/tower/tower_3_1.png",
       "size": 29854,
       "sha256": "7dcd03eb9206c9c26864c60810fa005b6684de700b3ff45db57007562178448a"
     },
     {
       "path": "assets/game/tower/tower_4.png",
+      "size": 64965,
+      "sha256": "b4dfd329e0b1c5289154a2acd025ea1bd22aa9ab977c93da3fcc82c0f4b121ba"
+    },
+    {
+      "path": "assets/game/tower/tower_4_1.png",
       "size": 25570,
       "sha256": "eb89236216c5b6aca0823c6791d8e6fdc1c887ff01a19965760f108c4cb8cbdd"
     },
     {
       "path": "assets/game/tower/tower_5.png",
+      "size": 69600,
+      "sha256": "eb756b96c248ee3cf587f333771dd5ed40f17db7a348593ee86d96ccd36de94f"
+    },
+    {
+      "path": "assets/game/tower/tower_5_1.png",
       "size": 28801,
       "sha256": "558e46c9c91b4aabbee9ea402885e51992be23d7e38bf141d7b490a4a7002b9c"
     },
     {
       "path": "assets/game/tower/tower_6.png",
+      "size": 62900,
+      "sha256": "488d7b8dba4f316bf4e07cec9eb9ecaae000fab205db15acf49b0e98a6e34792"
+    },
+    {
+      "path": "assets/game/tower/tower_6_1.png",
       "size": 24433,
       "sha256": "8567f84fd1b8e406d825296d9e937c1f9713af2916e4a0cbdf2d05ffbd437fd7"
     },
