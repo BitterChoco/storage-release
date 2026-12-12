@@ -454,13 +454,13 @@
     },
     {
       "path": "assets/game/icons/border_panel_1.png",
-      "size": 39056,
-      "sha256": "033904da327429b67d58712a407435b898b13b8e73e382066ffc3b180e07ae17"
+      "size": 331964,
+      "sha256": "9f49a7eea795093b4c65065fc50144eb557c6fa105af830f37c2f258a3e5f76a"
     },
     {
       "path": "assets/game/icons/border_value_1.png",
-      "size": 9677,
-      "sha256": "9eb14e367c188b21b55cf3a611a8855a666ee8e58749bd6bb9bfedb6d68c2b5a"
+      "size": 20683,
+      "sha256": "d655cd728fb7dcb2e7d31b29f87043dea8ba5d64bb43eb47d2a0aaee9cf34875"
     },
     {
       "path": "assets/game/icons/border_wave_1.png",
@@ -494,8 +494,8 @@
     },
     {
       "path": "assets/game/icons/button_blue_1.png",
-      "size": 21460,
-      "sha256": "f52a80fd77b0f77ab959ea14937f095c3ae25f52e570a20600641c74068bb3b0"
+      "size": 483694,
+      "sha256": "4e851dfb247bc1754ab011de343024d92bc06f4ab0af7b95736ab07d71391d58"
     },
     {
       "path": "assets/game/icons/button_bomb_1.png",
@@ -519,8 +519,8 @@
     },
     {
       "path": "assets/game/icons/button_purple_1.png",
-      "size": 8949,
-      "sha256": "7d31e9cee6b735c9d74a41957e560a6ac378d3541067bf8956a0b95a245de319"
+      "size": 24120,
+      "sha256": "35a33c87aaf4917ff20b05884b9d47e7c7015e51119e70f87f8b8f6138a6e1e0"
     },
     {
       "path": "assets/game/icons/button_yellow_1.png",
