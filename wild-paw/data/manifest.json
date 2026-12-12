@@ -454,6 +454,11 @@
     },
     {
       "path": "assets/game/icons/border_panel_1.png",
+      "size": 39056,
+      "sha256": "033904da327429b67d58712a407435b898b13b8e73e382066ffc3b180e07ae17"
+    },
+    {
+      "path": "assets/game/icons/border_panel_2.png",
       "size": 284334,
       "sha256": "959a13106581480496b8191dacf53003afbe0bd3d3d0f0f2baa476a268e68a8d"
     },
