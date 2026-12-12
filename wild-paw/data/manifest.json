@@ -478,6 +478,16 @@
       "sha256": "4a20ec6a932e800ff32d077aaccbfaca85ea5b79c30bc30a65ccd3d932c9be53"
     },
     {
+      "path": "assets/game/icons/button_aim_1.png",
+      "size": 83136,
+      "sha256": "e88733b603cbb9d1a7bbffbede0eeb4f924173be22e452587ca015e3c9b218ad"
+    },
+    {
+      "path": "assets/game/icons/button_auto_1.png",
+      "size": 80015,
+      "sha256": "7e90bea3922a0fee4336a986de8984decfb2d529a8fcd4f56dffaa2569f2d21a"
+    },
+    {
       "path": "assets/game/icons/button_back_1.png",
       "size": 24458,
       "sha256": "22f47eea607db01f232f500f4eda6f724a3d2d98be7b4d855b5240394a9fc4a6"
@@ -486,6 +496,26 @@
       "path": "assets/game/icons/button_blue_1.png",
       "size": 21460,
       "sha256": "f52a80fd77b0f77ab959ea14937f095c3ae25f52e570a20600641c74068bb3b0"
+    },
+    {
+      "path": "assets/game/icons/button_bomb_1.png",
+      "size": 79179,
+      "sha256": "a1eab0ac6193f79134a671e185a36941769a6a8d24e93035f52b9d4844e892cf"
+    },
+    {
+      "path": "assets/game/icons/button_dash_1.png",
+      "size": 78400,
+      "sha256": "ba53d3e594695da090bb94200954553d2f88cf0423dce11313a902a70b9f2516"
+    },
+    {
+      "path": "assets/game/icons/button_fire_1.png",
+      "size": 51476,
+      "sha256": "c76b758638cef4b4ee8eb3c3f0ed0398d3a90f442bc1bee5b78dd1c7426c069f"
+    },
+    {
+      "path": "assets/game/icons/button_heal_1.png",
+      "size": 49298,
+      "sha256": "1da562e3236f542b60d6aa736be1253f0966cd69074b1bf4faac3965e1f49858"
     },
     {
       "path": "assets/game/icons/button_purple_1.png",
